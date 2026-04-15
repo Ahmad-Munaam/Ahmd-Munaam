@@ -3,7 +3,7 @@
 **Frontend Developer** | React.js • Next.js • TypeScript
 
 🎯 Building production web apps with clean UI and smooth UX  
-🌱 Currently learning full-stack with NestJS + MongoDB  
+🌱 Currently building full-stack with NestJS + MongoDB (personal project)  
 💼 7 months experience as Junior Frontend Developer  
 🚀 Open to frontend developer roles
 
@@ -19,9 +19,22 @@
 
 ---
 
-## 📌 Pinned Projects
+## 📌 Pinned Projects (Public)
 
-Check out my best work below 👇
+Check out my public UI work below 👇
+
+---
+
+## 🔒 Featured Private Projects
+
+These are my most advanced projects — currently private due to company/IP policies, but I'm proud of what I've built:
+
+| Project | Stack | Live Demo | What Makes It Strong |
+|---------|-------|-----------|---------------------|
+| **Esports Tournament Management System** | React + NestJS + MongoDB + TypeScript + AI | [Live Demo](https://crewonix-esports-frontend.vercel.app/) | Full-stack app with AI match predictions, live leaderboards, tournament management — my biggest personal project |
+| **Paramount (PMTC Tourism Web App)** | Next.js + TypeScript + Tailwind + REST APIs | [Live Demo](https://stage.pmtc.pk/) | Company project — built frontend from scratch, integrated backend APIs, working daily with backend team |
+
+> 💡 *Both projects are live and accessible. The code is private, but I'm happy to walk through my contributions in an interview or screen share.*
 
 ---
 
