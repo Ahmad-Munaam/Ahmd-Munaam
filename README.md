@@ -1,9 +1,9 @@
 # 👋 Hi, I'm Ahmed Munaam
 
-**Frontend Developer** | React.js • Next.js • TypeScript
+**Frontend Developer** (with backend project experience) | React.js • Next.js • TypeScript
 
 🎯 Building production web apps with clean UI and smooth UX  
-🌱 Currently building full-stack with NestJS + MongoDB (personal project)  
+🌱 I also build full-stack apps — currently working with NestJS + MongoDB on a personal project  
 💼 7 months experience as Junior Frontend Developer  
 🚀 Open to frontend developer roles
 
@@ -11,9 +11,9 @@
 
 ## 🛠️ Tech I work with
 
-**Frontend:** React.js, Next.js, TypeScript, JavaScript, Tailwind CSS, Redux, TanStack Query
+**Frontend (daily):** React.js, Next.js, TypeScript, JavaScript, Tailwind CSS, Redux, TanStack Query
 
-**Backend (knowledge):** NestJS, Node.js, MongoDB, REST APIs, JWT
+**Backend (I understand & use):** NestJS, Node.js, MongoDB, REST APIs, JWT
 
 **Tools:** Git, GitHub, VS Code, Postman, Vercel
 
