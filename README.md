@@ -1,14 +1,14 @@
 # 👋 Hi, I'm Ahmad Munaam
 
 **Frontend Developer | React.js • Next.js • TypeScript**  
-*1+ year of professional frontend development experience | Full-stack project experience*
+*1+ year of professional frontend experience | Hands-on full-stack development*
 
-I build responsive, user-friendly web applications and develop complex frontend workflows. I work with cross-functional teams on production-focused applications and also build full-stack projects using NestJS, Node.js, and MongoDB.
+I build responsive web applications and complex frontend workflows with a focus on maintainable code and practical user experiences. Alongside my professional frontend work, I'm developing a full-stack esports platform using NestJS and MongoDB. I also use AI-assisted coding tools to explore solutions, debug, refactor, and review code—while taking responsibility for understanding the implementations.
 
 - 💼 **Junior Frontend Developer** at The Neo Solutions
-- 🎯 Focused on React.js, Next.js, TypeScript, and maintainable UI development
-- 🛠️ Building backend skills through hands-on full-stack projects
-- 🚀 Open to Frontend Developer opportunities
+- 🎯 **Core focus:** React.js, Next.js, TypeScript, reusable UI components, and API integration
+- 🧩 **Full-stack experience:** REST APIs, authentication, MongoDB, and NestJS
+- 🚀 **Interested in:** Frontend and Junior Full-Stack Developer opportunities
 
 ---
 
@@ -16,51 +16,66 @@ I build responsive, user-friendly web applications and develop complex frontend 
 
 **Languages:** JavaScript, TypeScript  
 **Frontend:** React.js, Next.js, Redux Toolkit, TanStack Query, Tailwind CSS, Bootstrap  
-**Backend:** Node.js, NestJS, REST APIs, JWT, role-based access control  
+**Backend:** Node.js, NestJS, REST APIs, JWT, role-based access control (RBAC)  
 **Databases:** MongoDB, MySQL  
+**AI-Assisted Development:** Cursor, ChatGPT, LLM-assisted coding, debugging, refactoring, code review  
 **Tools:** Git, GitHub, VS Code, Postman, Vercel
 
 ---
 
-## 💼 Selected Work
+## 💼 Featured Projects
 
-### 📧 Email Dispatcher — Email Marketing Platform (In Development)
+### 📧 Email Dispatcher — Email Marketing Platform *(In Development)*
 
-**Professional project | The Neo Solutions**  
-**Frontend:** Next.js, TypeScript, Tailwind CSS
+**Professional team project | The Neo Solutions**  
+**My focus:** Frontend design and implementation  
+**Frontend stack:** Next.js, TypeScript, Tailwind CSS
 
-Working on the frontend design and implementation of an email marketing platform with role-based workflows for super admins, owners, and staff.
+Contributing to a role-based email marketing platform for **Super Admin, Owner, and Staff** workflows. My frontend work covers:
 
-- Campaign creation and recipient management through dynamic segmentation and static groups
-- Reusable email templates and campaign management interfaces
-- Campaign analytics interfaces for delivery, opens, clicks, bounces, and failed recipients
-- Workflows for retrying failed sends and managing inactive recipients
+- Campaign creation with **dynamic audience segmentation** and **static recipient groups**
+- Reusable email templates and campaign configuration interfaces
+- Analytics dashboards for delivery status, opens, clicks, bounces, and failed recipients
+- Individual and bulk retry workflows, plus inactive-recipient management interfaces
+- Collaboration with the team on feature planning, technical decisions, and REST API integration
 
-*Developed collaboratively with the company team. Source code is private; features are still in development.*
+*In development. Company source code is private; this is a team project, and the work described reflects my frontend contributions.*
 
-### 🎮 Esports Tournament Management System (In Development)
+### 🎮 Esports Tournament Management System — Full-Stack Ecosystem *(In Development)*
 
 **Personal full-stack project**  
 **Stack:** React.js, Redux Toolkit, TanStack Query, NestJS, MongoDB, JWT
 
-Building a tournament management platform covering tournaments, rounds, matches, teams, and players, with player-level scoring and leaderboards.
+Building an esports tournament ecosystem that goes beyond basic CRUD operations, covering tournament workflows from scheduling to performance analysis.
+
+- Tournament, team, player, round, and match management with multi-round scheduling
+- Player-level scoring, structured match results, team rankings, and leaderboards
+- REST APIs, MongoDB data models, and JWT-based authentication
+- **Planned / evolving features:** AI-assisted screenshot score extraction with organizer review, match predictions, and live-streaming / live-match experiences
 
 **[View Project Preview](https://crewonix-esports-frontend.vercel.app/)** · *Source code is private*
 
 ### 🌍 Paramount — Tourism Web Application
 
-**Professional project | The Neo Solutions**  
-**Frontend:** Next.js, TypeScript, Tailwind CSS, REST APIs
+**Professional team project | The Neo Solutions**  
+**Frontend stack:** Next.js, TypeScript, Tailwind CSS, REST APIs
 
-Contributed to frontend development, responsive interfaces, reusable components, and backend API integration for a tourism web application.
+Contributed to a tourism platform by building responsive destination-discovery interfaces, reusable UI components, and backend-integrated frontend workflows. Worked with the development team on server-side rendering (SSR), user experience, and API integration.
 
 **[View Staging Site](https://stage.pmtc.pk/)** · *Company source code is private*
+
+### 🏢 CrewOnix — Company Website
+
+**Frontend project**  
+**Stack:** React.js, Tailwind CSS
+
+Designed and developed a mobile-friendly company website with reusable React components, structured service sections, and clear navigation focused on presenting the business and its services.
 
 ---
 
 ## 📌 Public Repositories
 
-Explore my public repositories below for frontend experiments, UI implementations, and other development work.
+Explore my public repositories below for UI implementations, frontend experiments, and other development work. For private projects, I'm happy to discuss my personal contributions and technical decisions during an interview, subject to confidentiality requirements.
 
 ---
 
